@@ -39,6 +39,7 @@
     color: #7c2d12; padding: 6px 8px; max-width: 100%;
     border: 2px solid #b45309; border-radius: 6px; background: #fff7ed;
     overflow-wrap: anywhere; word-break: break-word;
+    display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.4;
   }
   .row { display: flex; gap: 10px; flex-wrap: wrap; }
   button {
@@ -48,14 +49,20 @@
     padding: 10px 14px; cursor: pointer; transition: .15s; flex: 1;
   }
   button:hover { background: #155e75; }
+  /* Standalone buttons in the column panel must keep their natural height.
+     Only the SUBMIT/CLEAR row should share space with flex:1. */
+  #leftPanel > button, #leftPanel > .row > button { flex: none; }
+  #leftPanel > .row > button { flex: 1; }
   button.warn { background: #9d174d; }
   button.warn:hover { background: #831843; }
   .hintbox {
-    font-size: 16px; letter-spacing: 5px; color: #7c2d12;
+    font-size: 15px; line-height: 1.4; letter-spacing: 3px; color: #7c2d12;
     padding: 8px 10px; border: 2px dashed #b45309; border-radius: 6px;
-    background: #fff7ed; min-height: 20px; max-width: 100%;
+    background: #fff7ed; min-height: 40px; max-width: 100%;
+    display: flex; align-items: center; justify-content: flex-start;
     word-break: break-word; overflow-wrap: anywhere;
   }
+  #leftPanel .sub { line-height: 1.5; }
   .words { list-style: none; display: flex; flex-direction: column; gap: 8px; }
   .words li {
     font-size: 16px; letter-spacing: 4px; padding: 6px 10px;
@@ -172,7 +179,7 @@
 
     h1 { font-size: 18px; letter-spacing: 3px; }
     .current { font-size: 20px; letter-spacing: 2px; }
-    .hintbox { letter-spacing: 2px; font-size: 15px; }
+    .hintbox { letter-spacing: 2px; font-size: 15px; min-height: 40px; }
     .words li { letter-spacing: 2px; font-size: 14px; }
     .hint { font-size: 10px; }
   }

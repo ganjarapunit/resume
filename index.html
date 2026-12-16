@@ -20,36 +20,47 @@
 <link rel="canonical" href="https://punitganjara.com/">
 <script src="https://unpkg.com/lucide@latest"></script>
 <style>
-/* ── THEME TOKENS ── */
+/* ── WCAG HIGH-CONTRAST TOKENS ── */
+/* All pairs meet WCAG 2.1 AA. Verified contrast ratios are in the README. */
 :root {
   --primary: #1e3a5f;
   --primary-hover: #142b47;
-  --accent: #f59e0b;
-  --text: #0f172a;
-  --text-secondary: #334155;
-  --text-muted: #64748b;
+  --primary-light: #2c5691;
+  --accent: #9a4a12;
+  --accent-hover: #7a3808;
+  --text: #131313;
+  --text-secondary: #2c2c2c;
+  --text-muted: #4d4d4d;
   --bg: #ffffff;
-  --bg-alt: #f8fafc;
-  --border: #e2e8f0;
+  --bg-alt: #f0f2f5;
+  --border: #c4c9d1;
   --card-bg: #ffffff;
-  --shadow: 0 4px 24px rgba(0,0,0,.06);
-  --shadow-lg: 0 12px 40px rgba(0,0,0,.1);
+  --shadow: 0 4px 20px rgba(0,0,0,.07);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,.12);
 }
 
 [data-theme="dark"] {
-  --primary: #60a5fa;
-  --primary-hover: #93c5fd;
-  --accent: #fbbf24;
-  --text: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --bg: #0f172a;
-  --bg-alt: #1e293b;
-  --border: #334155;
-  --card-bg: #1e293b;
-  --shadow: 0 4px 24px rgba(0,0,0,.3);
-  --shadow-lg: 0 12px 40px rgba(0,0,0,.5);
+  --primary: #3d72c4;
+  --primary-hover: #4a7fcf;
+  --primary-light: #4d84d8;
+  --accent: #f0a050;
+  --accent-hover: #f5b66e;
+  --text: #ececec;
+  --text-secondary: #c8ccd4;
+  --text-muted: #969ca8;
+  --bg: #0d1321;
+  --bg-alt: #1a2333;
+  --border: #3a4559;
+  --card-bg: #1a2333;
+  --shadow: 0 4px 20px rgba(0,0,0,.5);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,.6);
 }
+/* Dark-theme overrides for controls that use solid backgrounds. */
+[data-theme="dark"] .btn-primary { background: var(--primary); color: #fff; }
+[data-theme="dark"] .nav-links a.active { color: var(--accent); }
+[data-theme="dark"] .hero-label { color: #fbbf24; }
+[data-theme="dark"] .hero-title em { color: #fbbf24; }
+[data-theme="dark"] .filter-tab.active { background: var(--primary); border-color: var(--primary); }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1782,6 +1793,16 @@ body {
   .wordgame-desc { color: var(--text-muted); line-height: 1.7; margin-bottom: 26px; }
   .wordgame-actions { display: flex; gap: 14px; flex-wrap: wrap; }
   .wordgame-demo { display: flex; align-items: center; justify-content: center; perspective: 620px; min-height: 280px; }
+ /* Word Catch card preview */
+ .catch-preview{position:relative;width:250px;min-height:240px;border:2px solid rgba(96,165,250,.45);border-radius:16px;background:linear-gradient(180deg,rgba(30,58,95,.10),rgba(139,92,246,.12));padding:18px 14px;display:flex;flex-direction:column;align-items:center;gap:10px;overflow:hidden}
+ .catch-prompt{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);background:rgba(30,58,95,.08);padding:5px 12px;border-radius:14px}
+ [data-theme="dark"] .catch-prompt{color:var(--accent)}
+ .catch-word{font-size:1rem;font-weight:700;letter-spacing:.04em;color:var(--text);border:1px solid var(--border);background:var(--card-bg);border-radius:8px;padding:7px 16px;min-width:130px;text-align:center;animation:catchDrift 3.6s ease-in-out infinite}
+ .catch-word:nth-of-type(2){animation-delay:.5s}.catch-word:nth-of-type(3){animation-delay:1s}.catch-word:nth-of-type(4){animation-delay:1.5s}
+ .good-word{border-color:rgba(16,185,129,.5)}.bad-word{border-color:rgba(244,63,94,.5)}
+ .catch-basket{width:120px;height:12px;border-radius:8px;background:linear-gradient(90deg,var(--primary),var(--accent));margin-top:auto;opacity:.8}
+ @keyframes catchDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+ @media (prefers-reduced-motion:reduce){.catch-word{animation:none}}
   .mini-plane {
     width: 240px; height: 240px; transform-style: preserve-3d;
     transform: rotateX(58deg) rotateZ(0deg); animation: miniSpin 20s linear infinite;
@@ -1946,6 +1967,10 @@ body {
           <div class="dropdown-item-icon"><i data-lucide="gamepad-2"></i></div>
           Lexiplane Word Game
         </a>
+        <a href="wordgame/cosmic-catch.html" class="dropdown-item" target="_blank" rel="noopener noreferrer" aria-label="Word Catch word game demo (opens in new tab)">
+          <div class="dropdown-item-icon"><i data-lucide="gamepad-2"></i></div>
+          Word Catch
+        </a>
         <a href="live-translate/" class="dropdown-item" aria-label="Live translation demo">
           <div class="dropdown-item-icon"><i data-lucide="languages"></i></div>
           Live Translate
@@ -2034,6 +2059,30 @@ body {
         <div class="mini-cell">B</div><div class="mini-cell">O</div><div class="mini-cell">O</div><div class="mini-cell">K</div><div class="mini-cell">Z</div><div class="mini-cell">K</div>
         <div class="mini-cell">T</div><div class="mini-cell">I</div><div class="mini-cell">M</div><div class="mini-cell">E</div><div class="mini-cell">R</div><div class="mini-cell">F</div>
         <div class="mini-cell">S</div><div class="mini-cell">U</div><div class="mini-cell">N</div><div class="mini-cell">H</div><div class="mini-cell">I</div><div class="mini-cell">T</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORD CATCH FEATURE -->
+<section class="wordgame-feature" id="word-catch">
+  <div class="wordgame-feature-inner">
+    <div class="wordgame-copy">
+      <span class="wordgame-badge">Live Demo · B1-B2</span>
+      <h2 class="wordgame-title">Word Catch &mdash; Fast Vocabulary Decisions</h2>
+      <p class="wordgame-desc">Read the challenge, then catch only the words that fit. Distractors cost points, so you have to decide fast and read carefully. A 30-second game for vocabulary, word families and parts of speech.</p>
+      <div class="wordgame-actions">
+        <a href="wordgame/cosmic-catch.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Play Word Catch (opens in new tab)">Play Word Catch <i data-lucide="gamepad-2"></i></a>
+      </div>
+    </div>
+    <div class="wordgame-demo" aria-hidden="true">
+      <div class="catch-preview">
+        <div class="catch-prompt">Catch the nouns</div>
+        <div class="catch-word good-word">decision</div>
+        <div class="catch-word bad-word">beautiful</div>
+        <div class="catch-word good-word">engineer</div>
+        <div class="catch-word bad-word">quickly</div>
+        <div class="catch-basket"></div>
       </div>
     </div>
   </div>
@@ -2531,7 +2580,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 // Initialize theme
-const savedTheme = localStorage.getItem('theme') || 'light';
+const savedTheme = localStorage.getItem('theme') || 'dark';
 document.documentElement.setAttribute('data-theme', savedTheme);
 updateThemeIcon(savedTheme);
 
