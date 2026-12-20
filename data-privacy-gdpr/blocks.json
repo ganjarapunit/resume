@@ -1,0 +1,146 @@
+[
+  {
+  "_id": "block-intro-overview",
+  "_type": "block",
+  "_parentId": "article-intro-overview",
+  "_components": [ "component-text-welcome", "component-text-objectives", "component-text-what-you-ll-learn" ]
+  },
+  {
+  "_id": "block-personal-data-def",
+  "_type": "block",
+  "_parentId": "article-what-is-personal-data",
+  "_components": [ "component-text-definition", "component-text-examples", "component-text-why-it-matters" ]
+  },
+  {
+  "_id": "block-anonymous-vs-pseudo",
+  "_type": "block",
+  "_parentId": "article-anonymous-vs-pseudonymous",
+  "_components": [ "component-text-comparison", "component-mcq-anonymous-test", "component-text-key-takeaway" ]
+  },
+  {
+  "_id": "block-six-bases",
+  "_type": "block",
+  "_parentId": "article-six-legal-bases",
+  "_components": [ "component-text-bases-intro", "component-text-basis-1-2", "component-text-basis-3-4", "component-text-basis-5-6", "component-text-which-apply" ]
+  },
+  {
+  "_id": "block-choose-basis",
+  "_type": "block",
+  "_parentId": "article-choosing-the-right-basis",
+  "_components": [ "component-text-scenario-intro", "component-gmcq-choose-basis-1", "component-gmcq-choose-basis-2", "component-gmcq-choose-basis-3" ]
+  },
+  {
+  "_id": "block-eight-principles",
+  "_type": "block",
+  "_parentId": "article-eight-principles",
+  "_components": [ "component-text-principles-intro", "component-text-principles-1-4", "component-text-principles-5-8", "component-mcq-principles-check" ]
+  },
+  {
+  "_id": "block-principles-scenarios",
+  "_type": "block",
+  "_parentId": "article-principles-in-practice",
+  "_components": [ "component-text-scenario-intro", "component-gmcq-principle-scenario-1", "component-gmcq-principle-scenario-2", "component-gmcq-principle-scenario-3" ]
+  },
+  {
+  "_id": "block-seven-principles",
+  "_type": "block",
+  "_parentId": "article-seven-foundational-principles",
+  "_components": [ "component-text-pbd-intro", "component-text-pbd-1-3", "component-text-pbd-4-5", "component-text-pbd-6-7", "component-text-pbd-importance" ]
+  },
+  {
+  "_id": "block-applying-pbd",
+  "_type": "block",
+  "_parentId": "article-applying-pbd",
+  "_components": [ "component-text-pbd-steps", "component-text-pbd-checklist", "component-text-pbd-real-world" ]
+  },
+  {
+  "_id": "block-common-risks",
+  "_type": "block",
+  "_parentId": "article-common-risks",
+  "_components": [ "component-text-risks-intro", "component-text-risk-1-3", "component-text-risk-4-6", "component-mcq-risk-identification" ]
+  },
+  {
+  "_id": "block-breach-response",
+  "_type": "block",
+  "_parentId": "article-data-breach-response",
+  "_components": [ "component-text-breach-steps", "component-text-72-hours", "component-text-reporting-chains", "component-text-what-not-to-do" ]
+  },
+  {
+  "_id": "block-what-is-dsar",
+  "_type": "block",
+  "_parentId": "article-what-is-a-dsar",
+  "_components": [ "component-text-dsar-definition", "component-text-rights-list", "component-text-timeframes", "component-text-exceptions" ]
+  },
+  {
+  "_id": "block-handling-dsar",
+  "_type": "block",
+  "_parentId": "article-handling-a-dsar",
+  "_components": [ "component-text-dsar-process", "component-text-verification", "component-text-redaction", "component-text-escalation", "component-gmcq-dsar-scenario" ]
+  },
+  {
+  "_id": "block-assessment-1",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-1" ]
+  },
+  {
+  "_id": "block-assessment-2",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-2" ]
+  },
+  {
+  "_id": "block-assessment-3",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-3" ]
+  },
+  {
+  "_id": "block-assessment-4",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-4" ]
+  },
+  {
+  "_id": "block-assessment-5",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-5" ]
+  },
+  {
+  "_id": "block-assessment-6",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-6" ]
+  },
+  {
+  "_id": "block-assessment-7",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-7" ]
+  },
+  {
+  "_id": "block-assessment-8",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-8" ]
+  },
+  {
+  "_id": "block-assessment-9",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-9" ]
+  },
+  {
+  "_id": "block-assessment-10",
+  "_type": "block",
+  "_parentId": "article-final-assessment",
+  "_components": [ "component-mcq-assess-10" ]
+  },
+  {
+  "_id": "block-summary",
+  "_type": "block",
+  "_parentId": "article-course-summary",
+  "_components": [ "component-text-summary", "component-text-next-steps", "component-text-resources" ]
+  }
+]

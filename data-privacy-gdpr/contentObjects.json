@@ -1,0 +1,105 @@
+[
+  {
+  "_id": "course",
+  "_type": "contentObject",
+  "title": "Data Privacy & GDPR Compliance",
+  "_children": [
+  "page-introduction",
+  "page-personal-data",
+  "page-legal-bases",
+  "page-protection-principles",
+  "page-privacy-by-design",
+  "page-privacy-risks",
+  "page-dsar",
+  "page-assessment",
+  "page-conclusion"
+  ]
+  },
+  {
+  "_id": "page-introduction",
+  "_type": "contentObject",
+  "title": "Introduction",
+  "_parentId": "course",
+  "_children": [
+  "article-intro-overview"
+  ]
+  },
+  {
+  "_id": "page-personal-data",
+  "_type": "contentObject",
+  "title": "Personal vs Anonymous Data",
+  "_parentId": "course",
+  "_children": [
+  "article-what-is-personal-data",
+  "article-anonymous-vs-pseudonymous"
+  ]
+  },
+  {
+  "_id": "page-legal-bases",
+  "_type": "contentObject",
+  "title": "Legal Bases for Processing",
+  "_parentId": "course",
+  "_children": [
+  "article-six-legal-bases",
+  "article-choosing-the-right-basis"
+  ]
+  },
+  {
+  "_id": "page-protection-principles",
+  "_type": "contentObject",
+  "title": "Data Protection Principles",
+  "_parentId": "course",
+  "_children": [
+  "article-eight-principles",
+  "article-principles-in-practice"
+  ]
+  },
+  {
+  "_id": "page-privacy-by-design",
+  "_type": "contentObject",
+  "title": "Privacy by Design",
+  "_parentId": "course",
+  "_children": [
+  "article-seven-foundational-principles",
+  "article-applying-pbd"
+  ]
+  },
+  {
+  "_id": "page-privacy-risks",
+  "_type": "contentObject",
+  "title": "Recognizing Privacy Risks",
+  "_parentId": "course",
+  "_children": [
+  "article-common-risks",
+  "article-data-breach-response"
+  ]
+  },
+  {
+  "_id": "page-dsar",
+  "_type": "contentObject",
+  "title": "Data Subject Access Requests",
+  "_parentId": "course",
+  "_children": [
+  "article-what-is-a-dsar",
+  "article-handling-a-dsar"
+  ]
+  },
+  {
+  "_id": "page-assessment",
+  "_type": "contentObject",
+  "title": "Knowledge Check",
+  "_parentId": "course",
+  "_children": [
+  "article-final-assessment"
+  ]
+  },
+  {
+  "_id": "page-conclusion",
+  "_type": "contentObject",
+  "title": "Course Summary",
+  "_parentId": "course",
+  "_children": [
+  "article-course-summary"
+  ]
+  }
+]

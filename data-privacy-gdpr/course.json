@@ -1,0 +1,41 @@
+{
+  "_id": "course",
+  "_type": "course",
+  "title": "Data Privacy & GDPR Compliance",
+  "displayTitle": "Data Privacy & GDPR Compliance",
+  "description": "A comprehensive course on GDPR compliance, data protection principles, and privacy by design for general staff who handle customer and client data.",
+  "body": "<p>Welcome to the Data Privacy & GDPR Compliance course. This course covers the essential knowledge every staff member needs to handle personal data responsibly and in compliance with GDPR and other data protection regulations.</p>",
+  "_theme": "adapt-contrib-vanilla",
+  "_menu": "adapt-contrib-boxmenu",
+  "_spoor": {
+  "_isEnabled": true,
+  "_tracking": {
+  "_requireCourseCompleted": true,
+  "_requireAssessmentSubmitted": true,
+  "_shouldStoreResponses": true,
+  "_shouldRecordInteractions": true
+  },
+  "_reporting": {
+  "_comment": "Set _courseSpecific: true for SCORM 2004, false for SCORM 1.2",
+  "_courseSpecific": true
+  }
+  },
+  "_accessibility": {
+  "_isEnabled": true,
+  "_shouldSupportLegacy": false,
+  "_isKeyboardNavigationOnly": false,
+  "_isTextProcessorEnabled": false
+  },
+  "_globals": {
+  "_components": {
+  "_text": {
+  "title": "Read the text below."
+  }
+  },
+  "_extensions": {
+  "_courseTheme": {
+  "_stylesheet": "portfolio-theme"
+  }
+  }
+  }
+}

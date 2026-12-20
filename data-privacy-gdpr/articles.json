@@ -1,0 +1,137 @@
+[
+  {
+  "_id": "article-intro-overview",
+  "_type": "article",
+  "_parentId": "page-introduction",
+  "_blocks": [ "block-intro-overview" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-what-is-personal-data",
+  "_type": "article",
+  "_parentId": "page-personal-data",
+  "_blocks": [ "block-personal-data-def" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-anonymous-vs-pseudonymous",
+  "_type": "article",
+  "_parentId": "page-personal-data",
+  "_blocks": [ "block-anonymous-vs-pseudo" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-six-legal-bases",
+  "_type": "article",
+  "_parentId": "page-legal-bases",
+  "_blocks": [ "block-six-bases" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-choosing-the-right-basis",
+  "_type": "article",
+  "_parentId": "page-legal-bases",
+  "_blocks": [ "block-choose-basis" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-eight-principles",
+  "_type": "article",
+  "_parentId": "page-protection-principles",
+  "_blocks": [ "block-eight-principles" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-principles-in-practice",
+  "_type": "article",
+  "_parentId": "page-protection-principles",
+  "_blocks": [ "block-principles-scenarios" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-seven-foundational-principles",
+  "_type": "article",
+  "_parentId": "page-privacy-by-design",
+  "_blocks": [ "block-seven-principles" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-applying-pbd",
+  "_type": "article",
+  "_parentId": "page-privacy-by-design",
+  "_blocks": [ "block-applying-pbd" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-common-risks",
+  "_type": "article",
+  "_parentId": "page-privacy-risks",
+  "_blocks": [ "block-common-risks" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-data-breach-response",
+  "_type": "article",
+  "_parentId": "page-privacy-risks",
+  "_blocks": [ "block-breach-response" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-what-is-a-dsar",
+  "_type": "article",
+  "_parentId": "page-dsar",
+  "_blocks": [ "block-what-is-dsar" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-handling-a-dsar",
+  "_type": "article",
+  "_parentId": "page-dsar",
+  "_blocks": [ "block-handling-dsar" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-final-assessment",
+  "_type": "article",
+  "_parentId": "page-assessment",
+  "_blocks": [ "block-assessment-1", "block-assessment-2", "block-assessment-3", "block-assessment-4", "block-assessment-5", "block-assessment-6", "block-assessment-7", "block-assessment-8", "block-assessment-9", "block-assessment-10" ],
+  "_assessment": { "_isEnabled": true, "_markWhenLastBlockComplete": true, "_masteryScore": 80 },
+  "_trickle": { "_isEnabled": false },
+  "_branching": { "_isEnabled": false }
+  },
+  {
+  "_id": "article-course-summary",
+  "_type": "article",
+  "_parentId": "page-conclusion",
+  "_blocks": [ "block-summary" ],
+  "_assessment": { "_isEnabled": false },
+  "_trickle": { "_isEnabled": true },
+  "_branching": { "_isEnabled": false }
+  }
+]

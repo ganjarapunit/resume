@@ -1,0 +1,62 @@
+[
+  {
+  "_id":"component-mcq-1",
+  "_type":"mcq",
+  "_content":"<p>What is the primary purpose of data protection regulations?</p>",
+  "_answer":"<p>Data protection regulations exist to safeguard personal information from unauthorized access, misuse, or disclosure. They ensure that individuals' privacy rights are respected and that organizations handle personal data responsibly and ethically.</p>"
+  },
+  {
+  "_id":"component-mcq-2",
+  "_type":"mcq",
+  "_content":"<p>Which of the following is an example of personal data?</p>",
+  "_answer":"<p>Personal data includes any information relating to an identified or identifiable living individual. This encompasses names, email addresses, IP addresses, financial information, and more.</p>"
+  },
+  {
+  "_id":"component-mcq-3",
+  "_type":"mcq",
+  "_content":"<p>What distinguishes personal data from anonymous data?</p>",
+  "_answer":"<p>Personal data can be linked to a specific individual, while anonymous data cannot. Anonymous data has no reasonable means of identifying the person it relates to.</p>"
+  },
+  {
+  "_id":"component-mcq-4",
+  "_type":"mcq",
+  "_content":"<p>Under GDPR, which of the following is NOT a valid legal basis for processing personal data?</p>",
+  "_answer":"<p>'Monetary gain' is not a valid legal basis for processing personal data under GDPR. The valid bases are: consent, contract, legal obligation, vital interests, public task, and legitimate interests.</p>"
+  },
+  {
+  "_id":"component-mcq-5",
+  "_type":"mcq",
+  "_content":"<p>What is the maximum time period an organization has to report a personal data breach to the supervisory authority?</p>",
+  "_answer":"<p>Under GDPR, organizations must report a personal data breach to the supervisory authority within 72 hours of becoming aware of it.</p>"
+  },
+  {
+  "_id":"component-mcq-6",
+  "_type":"mcq",
+  "_content":"<p>Which of the following is a data subject's right under GDPR?</p>",
+  "_answer":"<p>Data subjects have the right to access their personal data, request correction, request erasure, object to processing, and data portability.</p>"
+  },
+  {
+  "_id":"component-mcq-7",
+  "_type":"mcq",
+  "_content":"<p>What does 'purpose limitation' mean in the context of data protection?</p>",
+  "_answer":"<p>Purpose limitation means that personal data must be collected for specified, explicit, and legitimate purposes and not further processed in a way incompatible with those purposes.</p>"
+  },
+  {
+  "_id":"component-mcq-8",
+  "_type":"mcq",
+  "_content":"<p>Which of the following is an example of pseudonymised data?</p>",
+  "_answer":"<p>Pseudonymised data is personal data that has been processed so that it can no longer be attributed to a specific data subject without additional information. For example, replacing names with codes while keeping a separate key to re-identify individuals.</p>"
+  },
+  {
+  "_id":"component-mcq-9",
+  "_type":"mcq",
+  "_content":"<p>What is the role of a Data Protection Officer (DPO)?</p>",
+  "_answer":"<p>A Data Protection Officer ensures that the organization complies with data protection laws, advises on data protection impact assessments, acts as a contact point for supervisory authorities, and monitors internal compliance with data protection policies.</p>"
+  },
+  {
+  "_id":"component-mcq-10",
+  "_type":"mcq",
+  "_content":"<p>Under GDPR, what is 'data minimisation'?</p>",
+  "_answer":"<p>Data minimisation means that personal data must be collected for specified, explicit, and legitimate purposes and not further processed in a way incompatible with those purposes. Organizations should only collect and retain the minimum amount of data needed.</p>"
+  }
+]
