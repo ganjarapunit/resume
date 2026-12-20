@@ -1,0 +1,185 @@
+{
+  "_id": "block-intro-overview",
+  "_parentId": "page-introduction",
+  "_type": "block",
+  "_classes": "",
+  "title": "What is Data Privacy?",
+  "body": "<p>Data privacy refers to the proper handling, processing, storage, and usage of personal information. In a corporate context, it means ensuring that employee, customer, and partner data is protected throughout its lifecycle.</p>",
+  "_components": [
+  "component-text-intro-1"
+  ]
+},
+{
+  "_id": "block-intro-importance",
+  "_parentId": "page-introduction",
+  "_type": "block",
+  "_classes": "",
+  "title": "Why Privacy Matters for Professionals",
+  "body": "<p>Every day, corporate professionals make decisions involving personal data. A single privacy lapse can result in regulatory fines, reputational damage, and loss of customer trust.</p>",
+  "_components": [
+  "component-narrative-importance"
+  ]
+},
+{
+  "_id": "block-principles-overview",
+  "_parentId": "page-fundamentals",
+  "_type": "block",
+  "_classes": "",
+  "title": "The Seven Privacy Principles",
+  "body": "<p>Most global privacy frameworks are built on seven core principles. Understanding these will help you navigate any regulatory environment.</p>",
+  "_components": [
+  "component-text-principles-1"
+  ]
+},
+{
+  "_id": "block-principles-details",
+  "_parentId": "page-fundamentals",
+  "_type": "block",
+  "_classes": "",
+  "title": "Principles in Detail",
+  "body": "<p>Let us explore each principle and what it means for your daily work.</p>",
+  "_components": [
+  "component-narrative-principles"
+  ]
+},
+{
+  "_id": "block-principles-mcq",
+  "_parentId": "page-fundamentals",
+  "_type": "block",
+  "_classes": "",
+  "title": "Check Your Understanding",
+  "body": "<p>Test your knowledge of the core privacy principles.</p>",
+  "_components": [
+  "component-mcq-principles-1"
+  ]
+},
+{
+  "_id": "block-regulations-overview",
+  "_parentId": "page-regulations",
+  "_type": "block",
+  "_classes": "",
+  "title": "The Global Privacy Landscape",
+  "body": "<p>Privacy regulations vary by region but share common goals. This section introduces the major frameworks that shape corporate compliance.</p>",
+  "_components": [
+  "component-text-regulations-1"
+  ]
+},
+{
+  "_id": "block-regulations-gdpr",
+  "_parentId": "page-regulations",
+  "_type": "block",
+  "_classes": "",
+  "title": "GDPR: The Gold Standard",
+  "body": "<p>The General Data Protection Regulation (GDPR) sets the benchmark for privacy protection. Even companies outside the EU must comply when handling EU residents' data.</p>",
+  "_components": [
+  "component-text-gdpr-1"
+  ]
+},
+{
+  "_id": "block-regulations-ccpa",
+  "_parentId": "page-regulations",
+  "_type": "block",
+  "_classes": "",
+  "title": "CCPA and US Privacy Law",
+  "body": "<p>The California Consumer Privacy Act gives consumers control over their personal information. Many other US states are following suit with similar legislation.</p>",
+  "_components": [
+  "component-text-ccpa-1"
+  ]
+},
+{
+  "_id": "block-regulations-mcq",
+  "_parentId": "page-regulations",
+  "_type": "block",
+  "_classes": "",
+  "title": "Regulations Check",
+  "body": "<p>How well do you understand the key regulations?</p>",
+  "_components": [
+  "component-mcq-regulations-1"
+  ]
+},
+{
+  "_id": "block-scenario-overview",
+  "_parentId": "page-application",
+  "_type": "block",
+  "_classes": "",
+  "title": "Real-World Scenarios",
+  "body": "<p>Now let us apply what you have learned to realistic corporate situations.</p>",
+  "_components": [
+  "component-text-scenario-1"
+  ]
+},
+{
+  "_id": "block-scenario-data-breach",
+  "_parentId": "page-application",
+  "_type": "block",
+  "_classes": "",
+  "title": "Scenario: Data Breach Response",
+  "body": "<p>Your company has experienced a potential data breach. What steps should you take? Consider the privacy principles and regulatory requirements.</p>",
+  "_components": [
+  "component-narrative-breach"
+  ]
+},
+{
+  "_id": "block-scenario-consent",
+  "_parentId": "page-application",
+  "_type": "block",
+  "_classes": "",
+  "title": "Scenario: Consent Management",
+  "body": "<p>A marketing team wants to use customer email addresses for a new campaign. The data was collected two years ago. Can they proceed?</p>",
+  "_components": [
+  "component-narrative-consent"
+  ]
+},
+{
+  "_id": "block-scenario-mcq",
+  "_parentId": "page-application",
+  "_type": "block",
+  "_classes": "",
+  "title": "Application Check",
+  "body": "<p>Test your ability to apply privacy principles to real situations.</p>",
+  "_components": [
+  "component-mcq-scenario-1"
+  ]
+},
+{
+  "_id": "block-assessment-questions",
+  "_parentId": "page-assessment",
+  "_type": "block",
+  "_classes": "",
+  "title": "Assessment Questions",
+  "body": "<p>Answer the following questions to complete the assessment. You need 80% to pass.</p>",
+  "_components": [
+  "component-mcq-assess-1",
+  "component-mcq-assess-2",
+  "component-mcq-assess-3",
+  "component-mcq-assess-4",
+  "component-mcq-assess-5",
+  "component-mcq-assess-6",
+  "component-mcq-assess-7",
+  "component-mcq-assess-8",
+  "component-mcq-assess-9",
+  "component-mcq-assess-10"
+  ]
+},
+{
+  "_id": "block-summary-takeaways",
+  "_parentId": "page-summary",
+  "_type": "block",
+  "_classes": "",
+  "title": "Key Takeaways",
+  "body": "<p>Review the most important concepts from this course.</p>",
+  "_components": [
+  "component-narrative-summary"
+  ]
+},
+{
+  "_id": "block-summary-next-steps",
+  "_parentId": "page-summary",
+  "_type": "block",
+  "_classes": "",
+  "title": "Continue Your Learning",
+  "body": "<p>Explore additional resources to deepen your data privacy knowledge.</p>",
+  "_components": [
+  "component-text-next-steps"
+  ]
+}

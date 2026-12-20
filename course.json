@@ -1,0 +1,35 @@
+{
+  "_id": "course",
+  "_type": "course",
+  "title": "Data Privacy for Corporate Professionals",
+  "displayTitle": "Data Privacy Essentials",
+  "description": "A comprehensive corporate training course covering data privacy principles, compliance frameworks, and practical application for business professionals.",
+  "body": "<p>Welcome to Data Privacy Essentials. This course is designed for corporate professionals who need to understand data protection principles, regulatory compliance, and practical implementation strategies in today's digital landscape.</p>",
+  "_theme": "adapt-contrib-vanilla",
+  "_menu": "adapt-contrib-boxmenu",
+  "_spoor": {
+  "_isEnabled": true,
+  "_tracking": {
+  "_requireCourseCompleted": true,
+  "_requireAssessmentSubmitted": true,
+  "_shouldStoreResponses": true,
+  "_shouldRecordInteractions": true
+  },
+  "_reporting": {
+  "_courseSpecific": true
+  }
+  },
+  "_accessibility": {
+  "_isEnabled": true,
+  "_shouldSupportLegacy": false,
+  "_isKeyboardNavigationOnly": false,
+  "_isTextProcessorEnabled": false
+  },
+  "_globals": {
+  "_extensions": {
+  "_spoor": {
+  "_isEnabled": true
+  }
+  }
+  }
+}

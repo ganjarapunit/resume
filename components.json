@@ -1,0 +1,202 @@
+{
+  "_id": "component-text-intro-1",
+  "_type": "component",
+  "title": "Introduction Overview",
+  "body": "<p>Data privacy is no longer just an IT concern. Every corporate professional handles sensitive information daily, and understanding privacy principles is essential for compliance and trust.</p>",
+  "_parentId": "page-introduction",
+  "_order": 1
+},
+{
+  "_id": "component-narrative-importance",
+  "_type": "component",
+  "title": "Why Privacy Matters",
+  "body": "<p>Every day, corporate professionals make decisions involving personal data. A single privacy lapse can result in regulatory fines, reputational damage, and loss of customer trust.</p>",
+  "_parentId": "page-introduction",
+  "_order": 2
+},
+{
+  "_id": "component-text-principles-1",
+  "_type": "component",
+  "title": "Core Privacy Principles",
+  "body": "<p>From data minimization to purpose limitation, these principles form the foundation of every major privacy regulation worldwide.</p>",
+  "_parentId": "page-fundamentals",
+  "_order": 1
+},
+{
+  "_id": "component-narrative-principles",
+  "_type": "component",
+  "title": "Principles in Detail",
+  "body": "<p>Let us explore each principle and what it means for your daily work.</p>",
+  "_parentId": "page-fundamentals",
+  "_order": 2
+},
+{
+  "_id": "component-mcq-principles-1",
+  "_type": "component",
+  "title": "Principles Check",
+  "body": "<p>Test your knowledge of the core privacy principles.</p>",
+  "_parentId": "page-fundamentals",
+  "_order": 3
+},
+{
+  "_id": "component-text-regulations-1",
+  "_type": "component",
+  "title": "Global Privacy Landscape",
+  "body": "<p>Privacy regulations vary by region but share common goals. This section introduces the major frameworks that shape corporate compliance.</p>",
+  "_parentId": "page-regulations",
+  "_order": 1
+},
+{
+  "_id": "component-text-gdpr-1",
+  "_type": "component",
+  "title": "GDPR: The Gold Standard",
+  "body": "<p>The General Data Protection Regulation (GDPR) sets the benchmark for privacy protection. Even companies outside the EU must comply when handling EU residents' data.</p>",
+  "_parentId": "page-regulations",
+  "_order": 2
+},
+{
+  "_id": "component-text-ccpa-1",
+  "_type": "component",
+  "title": "CCPA and US Privacy Law",
+  "body": "<p>The California Consumer Privacy Act gives consumers control over their personal information. Many other US states are following suit with similar legislation.</p>",
+  "_parentId": "page-regulations",
+  "_order": 3
+},
+{
+  "_id": "component-mcq-regulations-1",
+  "_type": "component",
+  "title": "Regulations Check",
+  "body": "<p>How well do you understand the key regulations?</p>",
+  "_parentId": "page-regulations",
+  "_order": 4
+},
+{
+  "_id": "component-text-scenario-1",
+  "_type": "component",
+  "title": "Real-World Scenarios",
+  "body": "<p>Now let us apply what you have learned to realistic corporate situations.</p>",
+  "_parentId": "page-application",
+  "_order": 1
+},
+{
+  "_id": "component-narrative-breach",
+  "_type": "component",
+  "title": "Scenario: Data Breach Response",
+  "body": "<p>Your company has experienced a potential data breach. What steps should you take? Consider the privacy principles and regulatory requirements.</p>",
+  "_parentId": "page-application",
+  "_order": 2
+},
+{
+  "_id": "component-narrative-consent",
+  "_type": "component",
+  "title": "Scenario: Consent Management",
+  "body": "<p>A marketing team wants to use customer email addresses for a new campaign. The data was collected two years ago. Can they proceed?</p>",
+  "_parentId": "page-application",
+  "_order": 3
+},
+{
+  "_id": "component-mcq-scenario-1",
+  "_type": "component",
+  "title": "Application Check",
+  "body": "<p>Test your ability to apply privacy principles to real situations.</p>",
+  "_parentId": "page-application",
+  "_order": 4
+},
+{
+  "_id": "component-mcq-assess-1",
+  "_type": "component",
+  "title": "Assessment Question 1",
+  "body": "<p>What is the primary purpose of data privacy regulations?</p>",
+  "_parentId": "page-assessment",
+  "_order": 1
+},
+{
+  "_id": "component-mcq-assess-2",
+  "_type": "component",
+  "title": "Assessment Question 2",
+  "body": "<p>Which regulation gives EU residents the right to access their personal data?</p>",
+  "_parentId": "page-assessment",
+  "_order": 2
+},
+{
+  "_id": "component-mcq-assess-3",
+  "_type": "component",
+  "title": "Assessment Question 3",
+  "body": "<p>What does 'data minimization' mean in practice?</p>
+<p>Answer: Collect only the data you need for the stated purpose.</p>",
+  "_parentId": "page-assessment",
+  "_order": 3
+},
+{
+  "_id": "component-mcq-assess-4",
+  "_type": "component",
+  "title": "Assessment Question 4",
+  "body": "<p>Which principle requires that data be accurate and up-to-date?</p>",
+  "_parentId": "page-assessment",
+  "_order": 4
+},
+{
+  "_id": "component-mcq-assess-5",
+  "_type": "component",
+  "title": "Assessment Question 5",
+  "body": "<p>What is the difference between data privacy and data security?</p>",
+  "_parentId": "page-assessment",
+  "_order": 5
+},
+{
+  "_id": "component-mcq-assess-6",
+  "_type": "component",
+  "title": "Assessment Question 6",
+  "body": "<p>Which of the following is a key right under GDPR?</p>",
+  "_parentId": "page-assessment",
+  "_order": 6
+},
+{
+  "_id": "component-mcq-assess-7",
+  "_type": "component",
+  "title": "Assessment Question 7",
+  "body": "<p>What is the role of a Data Protection Officer (DPO)?</p>",
+  "_parentId": "page-assessment",
+  "_order": 7
+},
+{
+  "_id": "component-mcq-assess-8",
+  "_type": "component",
+  "title": "Assessment Question 8",
+  "body": "<p>When should a Data Protection Impact Assessment (DPIA) be conducted?</p>",
+  "_parentId": "page-assessment",
+  "_order": 8
+},
+{
+  "_id": "component-mcq-assess-9",
+  "_type": "component",
+  "title": "Assessment Question 9",
+  "body": "<p>What are the main differences between GDPR and CCPA?</p>",
+  "_parentId": "page-assessment",
+  "_order": 9
+},
+{
+  "_id": "component-mcq-assess-10",
+  "_type": "component",
+  "title": "Assessment Question 10",
+  "body": "<p>What is the maximum fine for GDPR violations?</p>",
+  "_parentId": "page-assessment",
+  "_order": 10
+},
+{
+  "_id": "component-narrative-summary",
+  "_type": "component",
+  "title": "Summary",
+  "body": "<p>Review the key concepts covered in this course.</p>",
+  "_parentId": "page-summary",
+  "_order": 1
+},
+{
+  "_id": "component-text-next-steps",
+  "_type": "component",
+  "title": "Next Steps",
+  "body": "<p>Explore additional resources to deepen your data privacy knowledge.</p>",
+  "_parentId": "page-summary",
+  "_order": 2
+}
+}

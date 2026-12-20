@@ -1,0 +1,91 @@
+{
+  "_id": "page-introduction",
+  "_type": "article",
+  "title": "Introduction to Data Privacy",
+  "displayTitle": "Introduction",
+  "description": "Understand what data privacy means in the corporate context and why it matters.",
+  "body": "<p>Data privacy is no longer just an IT concern. Every corporate professional handles sensitive information daily, and understanding privacy principles is essential for compliance and trust.</p>",
+  "_parentId": "course",
+  "_order": 1,
+  "_blocks": [
+  "block-intro-overview",
+  "block-intro-importance"
+  ]
+},
+{
+  "_id": "page-fundamentals",
+  "_type": "article",
+  "title": "Core Privacy Principles",
+  "displayTitle": "Core Principles",
+  "description": "Learn the fundamental principles of data protection that underpin global privacy frameworks.",
+  "body": "<p>From data minimization to purpose limitation, these principles form the foundation of every major privacy regulation worldwide.</p>",
+  "_parentId": "course",
+  "_order": 2,
+  "_blocks": [
+  "block-principles-overview",
+  "block-principles-details",
+  "block-principles-mcq"
+  ]
+},
+{
+  "_id": "page-regulations",
+  "_type": "article",
+  "title": "Global Privacy Regulations",
+  "displayTitle": "Regulations",
+  "description": "Explore GDPR, CCPA, and other key regulations that impact corporate operations.",
+  "body": "<p>Understanding the regulatory landscape is critical for any organization handling personal data. This section covers the major frameworks and their practical implications.</p>",
+  "_parentId": "course",
+  "_order": 3,
+  "_blocks": [
+  "block-regulations-overview",
+  "block-regulations-gdpr",
+  "block-regulations-ccpa",
+  "block-regulations-mcq"
+  ]
+},
+{
+  "_id": "page-application",
+  "_type": "article",
+  "title": "Practical Application",
+  "displayTitle": "Application",
+  "description": "Apply privacy principles to real-world corporate scenarios and decision-making.",
+  "body": "<p>Knowledge becomes valuable when applied. This section presents realistic scenarios where privacy decisions impact business outcomes.</p>",
+  "_parentId": "course",
+  "_order": 4,
+  "_blocks": [
+  "block-scenario-overview",
+  "block-scenario-data-breach",
+  "block-scenario-consent",
+  "block-scenario-mcq"
+  ]
+},
+{
+  "_id": "page-assessment",
+  "_type": "article",
+  "title": "Knowledge Assessment",
+  "displayTitle": "Assessment",
+  "description": "Test your understanding of data privacy concepts through a comprehensive assessment.",
+  "body": "<p>This assessment covers all key topics from the course. You need to achieve at least 80% to demonstrate competency.</p>",
+  "_parentId": "course",
+  "_order": 5,
+  "_assessment": {
+  "_isEnabled": true
+  },
+  "_blocks": [
+  "block-assessment-questions"
+  ]
+},
+{
+  "_id": "page-summary",
+  "_type": "article",
+  "title": "Course Summary",
+  "displayTitle": "Summary",
+  "description": "Key takeaways and next steps for continuing your data privacy education.",
+  "body": "<p>Review the key concepts covered in this course and discover resources for ongoing learning.</p>",
+  "_parentId": "course",
+  "_order": 6,
+  "_blocks": [
+  "block-summary-takeaways",
+  "block-summary-next-steps"
+  ]
+}

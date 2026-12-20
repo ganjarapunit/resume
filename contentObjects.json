@@ -1,0 +1,25 @@
+{
+  "_id": "course",
+  "_type": "contentObject",
+  "title": "Data Privacy Essentials",
+  "displayTitle": "Data Privacy Essentials",
+  "description": "Master data privacy principles, compliance frameworks, and practical application for corporate professionals.",
+  "body": "<p>This course covers the essential knowledge corporate professionals need to protect sensitive data, comply with regulations, and make privacy-conscious decisions in their daily work.</p>",
+  "_menu": "adapt-contrib-boxmenu",
+  "_theme": "adapt-contrib-vanilla",
+  "_parentId": "course",
+  "_order": 1,
+  "_children": [
+  "page-introduction",
+  "page-fundamentals",
+  "page-regulations",
+  "page-application",
+  "page-assessment",
+  "page-summary"
+  ],
+  "_extensions": {
+  "_spoor": {
+  "_isEnabled": true
+  }
+  }
+}
