@@ -7,14 +7,11 @@
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <metadata>
-
   </metadata>
 
   <organizations default="data_privacy_org">
-
   </organizations>
 
   <resources>
-
   </resources>
 </manifest>
