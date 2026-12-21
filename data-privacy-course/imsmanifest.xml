@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest identifier="data_privacy_new_hires" version="1.0"
-  xmlns="http://imsproject.com/xsd/imscp_rootv1p1p2"
-  xmlns:adl="http://www.adlnet.org/xsd/adlrootv1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
   xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+  http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
 
   <metadata>
   </metadata>
 
-  <organizations default="course_organization">
+  <organizations default="data_privacy_org">
+
   </organizations>
 
   <resources>
