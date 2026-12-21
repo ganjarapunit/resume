@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<manifest identifier="data_privacy_new_hires" version="1.0"
-  xmlns="http://www.imsproject.org/xsd/imscp_v1p1"
-  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="data_privacy_new_hires" version="1.0.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p2p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_v1p1 imscp_v1p1.xsd
-  http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd">
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p2p2 imscp_rootv1p2p2.xsd
+  http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
 
   <metadata>
   </metadata>
@@ -15,10 +15,44 @@
 
   <title>Data Privacy Essentials for New Hires</title>
 
-  <item identifier="item_1" identifierref="res_1" isvisible="true">
+  <item identifier="item_01" identifierref="resource_01" adlcp:masteryScore="80">
+  <title>Welcome</title>
+  </item>
 
-  <title>Data Privacy Essentials for New Hires</title>
+  <item identifier="item_02" identifierref="resource_01">
+  <title>What is GDPR?</title>
+  </item>
 
+  <item identifier="item_03" identifierref="resource_01">
+  <title>What is Personal Data?</title>
+  </item>
+
+  <item identifier="item_04" identifierref="resource_01">
+  <title>The 7 GDPR Principles</title>
+  </item>
+
+  <item identifier="item_05" identifierref="resource_01">
+  <title>Lawful Basis for Processing</title>
+  </item>
+
+  <item identifier="item_06" identifierref="resource_01">
+  <title>Data Subject Rights</title>
+  </item>
+
+  <item identifier="item_07" identifierref="resource_01">
+  <title>Reporting a Data Breach</title>
+  </item>
+
+  <item identifier="item_08" identifierref="resource_01">
+  <title>Interactive Quiz</title>
+  </item>
+
+  <item identifier="item_09" identifierref="resource_01">
+  <title>Course Summary</title>
+  </item>
+
+  <item identifier="item_10" identifierref="resource_01">
+  <title>Completion</title>
   </item>
 
   </organization>
@@ -26,17 +60,9 @@
   </organizations>
 
   <resources>
-
-  <resource identifier="res_1" type="webcontent" href="index.html">
-
+  <resource identifier="resource_01" type="webcontent" href="index.html" adlcp:scormtype="sco">
   <file href="index.html"/>
-
-  <file href="scorm-api.js"/>
-
-  <file href="course-engine.js"/>
-
   </resource>
-
   </resources>
 
 </manifest>
